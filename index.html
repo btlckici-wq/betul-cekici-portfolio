@@ -8,7 +8,8 @@
 <meta property="og:title" content="Betül Çekici — Creative / Motion Designer">
 <meta property="og:description" content="Art Direction, Motion Design, AI Film & Visual Storytelling.">
 <meta property="og:type" content="website">
-<meta property="og:image" content="thumb.jpg">
+<meta property="og:image" content="https://betulcekiciportfolio.vercel.app/thumb.jpg">
+<meta property="og:url" content="https://betulcekiciportfolio.vercel.app/">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' fill='%23191818'/%3E%3Ctext x='50' y='72' font-size='64' text-anchor='middle' fill='%23ff1f8e' font-family='Arial Black,Arial' font-weight='900' font-style='italic'%3EB%3C/text%3E%3C/svg%3E">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -275,7 +276,7 @@ footer{display:flex;justify-content:space-between;padding:40px var(--pad) 34px;f
     <div class="arc"></div>
     <div class="portrait">
       <div class="edge" data-torn="9"></div>
-      <div class="pic" data-torn="6"><img src="img/portrait.jpg" alt="Betül Çekici"></div>
+      <div class="pic" data-torn="6"><img src="portrait.jpg" alt="Betül Çekici"></div>
       <div class="tape"></div>
     </div>
     <svg class="spray" viewBox="0 0 100 190" aria-hidden="true">
@@ -369,21 +370,21 @@ footer{display:flex;justify-content:space-between;padding:40px var(--pad) 34px;f
 // İşler — bu sırayla görünür.
 // size: "9x16" (dikey), "16x9" (yatay) ya da "1x1" (kare)
 // cats: filtrelerde görüneceği kategoriler → campaign | short drama | ai film | motion | visual design
-// src: video ya da görsel yolu (ör. "videos/kiehls.mp4"). Boşsa yer tutucu görünür.
+// src: video ya da görsel yolu (ör. "kiehls.mp4"). Boşsa yer tutucu görünür.
 // thumb: video için kapak görseli (isteğe bağlı)
 const WORKS = [
-  { title:"Kiehl’s – Acne Serum Launch",   desc:"Campaign Design & Motion",                     size:"9x16", cats:["campaign","motion"],              src:"videos/kiehls.mp4", thumb:"img/kiehls.jpg" },
-  { title:"Ritmo de la Vita",              desc:"Visual Design & Motion",                       size:"9x16", cats:["visual design","motion"],         src:"videos/ritmo.mp4", thumb:"img/ritmo.jpg" },
-  { title:"BluTV – Weekend Campaign",      desc:"Performance Creative",                         size:"16x9", cats:["campaign"],                       src:"videos/blutv.mp4", thumb:"img/blutv.jpg" },
-  { title:"Perwoll – Campaign Key Visuals",desc:"Key Visual Design & Motion",                   size:"16x9", cats:["campaign","visual design","motion"], src:"videos/perwoll.mp4", thumb:"img/perwoll.jpg" },
-  { title:"Jolly Blocks",                  desc:"Game Visual Design & Motion",                  size:"9x16", cats:["visual design","motion"],         src:"videos/jolly-blocks.mp4", thumb:"img/jolly-blocks.jpg" },
-  { title:"Getcontact – Halloween",        desc:"AI-Generated Performance Creative",            size:"9x16", cats:["ai film","campaign"],             src:"videos/getcontact-halloween.mp4", thumb:"img/getcontact-halloween.jpg" },
-  { title:"eSIM io – Christmas",           desc:"AI-Generated Performance Creative",            size:"9x16", cats:["ai film","campaign"],             src:"videos/esim-christmas.mp4", thumb:"img/esim-christmas.jpg" },
-  { title:"Short Drama Project",           desc:"AI Filmmaking & Storytelling",                 size:"9x16", cats:["short drama","ai film"],          src:"videos/short-drama.mp4", thumb:"img/short-drama.jpg" },
-  { title:"Magnum – Dubai Launch",         desc:"Social Media Design & Motion",                 size:"9x16", cats:["campaign","motion"],              src:"videos/magnum.mp4", thumb:"img/magnum.jpg" },
-  { title:"Getcontact – Social Media",     desc:"Social Media Design & Art Direction",          size:"16x9", cats:["visual design"],                  src:"img/getcontact-sm.jpg", thumb:"" },
-  { title:"eSIM io – Social Media",        desc:"Social Media Design & Art Direction",          size:"16x9", cats:["visual design"],                  src:"img/esim-sm.jpg", thumb:"" },
-  { title:"Animated Short Film",           desc:"Illustration, Hybrid Animation & Visual Storytelling", size:"16x9", cats:["motion","visual design"], src:"videos/animated-short.mp4", thumb:"img/animated-short.jpg" },
+  { title:"Kiehl’s – Acne Serum Launch",   desc:"Campaign Design & Motion",                     size:"9x16", cats:["campaign","motion"],              src:"kiehls.mp4", thumb:"kiehls.jpg" },
+  { title:"Ritmo de la Vita",              desc:"Visual Design & Motion",                       size:"9x16", cats:["visual design","motion"],         src:"ritmo.mp4", thumb:"ritmo.jpg" },
+  { title:"BluTV – Weekend Campaign",      desc:"Performance Creative",                         size:"16x9", cats:["campaign"],                       src:"blutv.mp4", thumb:"blutv.jpg" },
+  { title:"Perwoll – Campaign Key Visuals",desc:"Key Visual Design & Motion",                   size:"16x9", cats:["campaign","visual design","motion"], src:"perwoll.mp4", thumb:"perwoll.jpg" },
+  { title:"Jolly Blocks",                  desc:"Game Visual Design & Motion",                  size:"9x16", cats:["visual design","motion"],         src:"jolly-blocks.mp4", thumb:"jolly-blocks.jpg" },
+  { title:"Getcontact – Halloween",        desc:"AI-Generated Performance Creative",            size:"9x16", cats:["ai film","campaign"],             src:"getcontact-halloween.mp4", thumb:"getcontact-halloween.jpg" },
+  { title:"eSIM io – Christmas",           desc:"AI-Generated Performance Creative",            size:"9x16", cats:["ai film","campaign"],             src:"esim-christmas.mp4", thumb:"esim-christmas.jpg" },
+  { title:"Short Drama Project",           desc:"AI Filmmaking & Storytelling",                 size:"9x16", cats:["short drama","ai film"],          src:"short-drama.mp4", thumb:"short-drama.jpg" },
+  { title:"Magnum – Dubai Launch",         desc:"Social Media Design & Motion",                 size:"9x16", cats:["campaign","motion"],              src:"magnum.mp4", thumb:"magnum.jpg" },
+  { title:"Getcontact – Social Media",     desc:"Social Media Design & Art Direction",          size:"16x9", cats:["visual design"],                  src:"getcontact-sm.jpg", thumb:"" },
+  { title:"eSIM io – Social Media",        desc:"Social Media Design & Art Direction",          size:"16x9", cats:["visual design"],                  src:"esim-sm.jpg", thumb:"" },
+  { title:"Animated Short Film",           desc:"Illustration, Hybrid Animation & Visual Storytelling", size:"16x9", cats:["motion","visual design"], src:"animated-short.mp4", thumb:"animated-short.jpg" },
 ];
 
 const XP = [
